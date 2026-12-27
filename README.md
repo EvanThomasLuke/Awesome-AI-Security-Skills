@@ -141,6 +141,10 @@ https://github.com/elementalsouls/Claude-OSINT
 
 https://github.com/RedHatProductSecurity/prodsec-skills
 
+https://github.com/ShulkwiSEC/bb-huge - Self-hosted bug bounty hub & MCP server bundling 350+ curated security skills across Web, Mobile, Binary, and Source Code auditing for Claude Code, Codex, Gemini CLI, and OpenCode.
+
+https://github.com/ShulkwiSEC/bb-huge-pro - Pro edition of bb-huge with 423 routed security skills, 121 MCP tools, a multi-agent Referee Harness, policy-gated 24-stage recon, typed Knowledge Graph v9 exploit-chain inference, and a local Practice Lab.
+
 
 * Free Threat Modeling Prompts: https://github.com/jmanico/grim-prompter/
 * Free Third Party Library Reduction Prompts: https://github.com/jmanico/trim-reaper/
