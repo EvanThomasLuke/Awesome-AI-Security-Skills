@@ -141,6 +141,7 @@ https://github.com/elementalsouls/Claude-OSINT
 
 https://github.com/RedHatProductSecurity/prodsec-skills
 
+https://github.com/CybeDefend/cybedefend
 
 * Free Threat Modeling Prompts: https://github.com/jmanico/grim-prompter/
 * Free Third Party Library Reduction Prompts: https://github.com/jmanico/trim-reaper/
