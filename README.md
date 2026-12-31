@@ -65,6 +65,7 @@ https://github.com/elementalsouls/Claude-BugHunter - A Claude Code skill bundle 
 
 https://github.com/Gabson0x/bountyforge - All-round bug bounty skill for Claude Code parallelized agents for smart contract audits (EVM, Move, Solana, TRON), web/API security, and submission-ready reports for HackerOne, Bugcrowd, Intigriti & Immunefi.
 
+https://github.com/CybeDefend/cybedefend - An open source skill for AI agents. One command audits a repository: AppSec scanners run first, then your agent looks for business logic and access control flaws. Each proven flaw comes with an exploit written as a test.
 
 # Skill Scanners 
 
@@ -141,7 +142,7 @@ https://github.com/elementalsouls/Claude-OSINT
 
 https://github.com/RedHatProductSecurity/prodsec-skills
 
-https://github.com/CybeDefend/cybedefend
+
 
 * Free Threat Modeling Prompts: https://github.com/jmanico/grim-prompter/
 * Free Third Party Library Reduction Prompts: https://github.com/jmanico/trim-reaper/
